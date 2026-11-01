@@ -1,6 +1,6 @@
 # anilist-metadata
 
-A small Python tool that makes metadata files for your comics and light novels, using [AniList](https://anilist.co).
+A small Python tool that makes metadata files for your manga and light novels, using [AniList](https://anilist.co).
 
 - **Comics (CBZ):** makes `ComicInfo.xml`
 - **Light novels (EPUB):** makes `metadata.opf` (and can write the data into the EPUB)
