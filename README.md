@@ -1,4 +1,4 @@
-# anilist-metadata
+# anilist-book-metadata
 
 A small Python tool that makes metadata files for your manga and light novels, using [AniList](https://anilist.co).
 
